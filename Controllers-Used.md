@@ -13,7 +13,7 @@ imageUploadPost
 Controller: 
 GarbageDisposal
 
-Methods:
+Methods: 
 turnOn
 1. Grabs user id.
 2. Matches it with listings in database and returns ones that do.
@@ -25,5 +25,5 @@ dump(Request $request)
 2. Grabs userinput which, is what listings ids that the user wants to delete.
 3. Grabs listings the the user created.
 4. Takes the listings id's that the user wants deleted and puts them into an array.
-5. If the listing ids that the user wants deleted is found when compared to the ones pulled from the listings the users created. Then it is deleted.
+5. If the listing ids that the user wants deleted is found when compared to the ones pulled from the listings database the users created. Then it is deleted.
 
