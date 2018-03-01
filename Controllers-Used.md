@@ -27,3 +27,15 @@ dump(Request $request)
 4. Takes the listings id's that the user wants deleted and puts them into an array.
 5. If the listing ids that the user wants deleted is found when compared to the ones pulled from the listings database the users created. Then it is deleted.
 
+Controller:    
+homeDirectory
+
+Methods:    
+
+updatingHomePage(Request $request)
+1. Grabs front page updates that are stored in the marketUpdate table.
+2. The table starts storing the front page text from 0. So, in order to grab the most recent entry we count how many entries are int he marketUpdate table and minus it by 1.
+3. Checks to make sure database is running by connecting to it.
+4. Sends front page text and status to the next view cagedOnion.
+
+
