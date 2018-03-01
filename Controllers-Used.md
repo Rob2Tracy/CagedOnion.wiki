@@ -13,7 +13,7 @@ imageUploadPost
 Controller: 
 GarbageDisposal
 
-Methods: 
+Methods:    
 turnOn
 1. Grabs user id.
 2. Matches it with listings in database and returns ones that do.
