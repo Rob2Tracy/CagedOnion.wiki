@@ -51,4 +51,33 @@ panelAccess
 
 Methods:    
 papersPlease
-1. Grabs current user 
+1. Grabs the user id of the logged in user.
+2. If the user id matches the one of the admin of the page you move onto the admin panel.  
+3. If there isn't a match a user gets thrown back to the home page.
+
+loadListings    
+1. Runs papersPlease method
+2. Loads the entire listing from the marketListing database.
+3. Returns listingApprove view where the admin can approve listings.
+
+updateListings
+1. Runs papersPlease method.
+2. Grabs listings ids and puts them into an array.
+3. Changes ok value in a table in a row in marketListings table.
+
+deleteListings    
+1. Runs paperPlease method.
+2. Grab listings from table marketListings.
+3. Sends listings to views that then display them.
+
+deleteListingsNow(Request $request)
+1. Runs paperPlease method.
+2. Grabs entered listing ids to be deleted .
+3. Put listings ids into mysql delete statement.
+4. Sends admin panel view.
+
+frontPanel(Request $request)
+1. Runs paperPlease method.
+2. Grabs userinput.
+3. Sends userinput into marketUpdate.
+4. Sends admin panel view.
