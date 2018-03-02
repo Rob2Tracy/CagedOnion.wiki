@@ -38,4 +38,17 @@ updatingHomePage(Request $request)
 3. Checks to make sure database is running by connecting to it.
 4. Sends front page text and status to the next view cagedOnion.
 
+Controllers:    
+listingMake
 
+Methods:    
+send
+1. Grabs sessions.
+2. Sends cookedCarrot view.
+
+Controllers:    
+panelAccess
+
+Methods:    
+papersPlease
+1. Grabs current user 
